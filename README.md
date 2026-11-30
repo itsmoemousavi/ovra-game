@@ -29,7 +29,7 @@
   <img src="docs/images/gameplay-river-fight.jpg" alt="A fight beside the river: a whirlpool spell around two heroes" width="840" />
 </p>
 
-> **Status:** in development, version 0.19.3. You can play against bots or with friends using a game code. Online matchmaking and app-store releases are planned. See the [patch notes](CHANGELOG.md).
+> **Status:** in development, version 0.19.4. You can play against bots or with friends using a game code. Online matchmaking and app-store releases are planned. See the [patch notes](CHANGELOG.md).
 
 ## What's in the game
 

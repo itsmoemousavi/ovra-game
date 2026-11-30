@@ -1004,6 +1004,6 @@ input#name-input, .friend-screen input { border-radius: 3px !important; border-c
 #clock { color: #f4e6c2; }
 /* Minimap frame (placed by main.ts around the minimap); the shield and ping buttons sit clear of it. */
 #mm-frame { position: absolute; pointer-events: none; background: url('./hud-art/mmframe.png') 0 0 / 100% 100% no-repeat; }
-/* The level-up "+" stays still and always sits above the spell button and its gold rim. */
-#actions .learn { z-index: 5; }
+/* The level-up "+" stays still and sits above the spell button and its gold rim (3), but below the shop and other windows (5 and up). */
+#actions .learn { z-index: 4; }
 #actions .learn.show { animation: none; }
