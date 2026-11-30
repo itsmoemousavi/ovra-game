@@ -661,7 +661,7 @@ export const HEROES: Record<HeroId, HeroDef> = {
 
 export const HERO_IDS: HeroId[] = ['brakk', 'vexa', 'orin', 'syl', 'grom', 'kaela', 'morra', 'seren', 'rhen'];
 
-/** Highest level an ability may have at a given hero level (Dota-style). */
+/** Highest level an ability may have at a given hero level. */
 export function maxAbilityLevel(def: AbilityDef, heroLevel: number): number {
   if (def.ultimate) return heroLevel >= 14 ? 3 : heroLevel >= 10 ? 2 : heroLevel >= 6 ? 1 : 0;
   return Math.min(4, Math.ceil(heroLevel / 2));

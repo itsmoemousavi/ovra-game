@@ -9,7 +9,7 @@ The version you're playing is shown in **Settings → View** in the game.
 
 | Version | Milestone | Date |
 |---|---|---|
-| [0.19.x](#019x--the-late-game) | The late game | 2026-11-11 |
+| [0.19.x](#019x--the-late-game) | The late game | 2026-11-11 to 11-30 |
 | [0.18.x](#018x--the-laurel-look) | The Laurel look | 2026-11-11 |
 | [0.17.x](#017x--new-sounds) | New sounds | 2026-11-06 |
 | [0.16.x](#016x--play-with-friend) | Play with Friend | 2026-11-06 |
@@ -32,6 +32,10 @@ The version you're playing is shown in **Settings → View** in the game.
 ---
 
 ## 0.19.x · The late game
+
+### 0.19.3
+
+- **Behind the scenes:** new documentation with separate pages for gameplay, heroes, items, controls, multiplayer, architecture, development and credits, plus new screenshots.
 
 ### 0.19.2
 

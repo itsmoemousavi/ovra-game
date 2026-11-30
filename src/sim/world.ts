@@ -2274,7 +2274,7 @@ export class World {
   }
 
   /**
-   * Structure protection rules (Dota-style):
+   * Structure protection rules:
    *  - Tier 1 towers: always attackable.
    *  - Tier 2 tower of a lane: after that lane's tier 1 falls.
    *  - Tier 3 tower of a lane: after that lane's tier 2 falls.

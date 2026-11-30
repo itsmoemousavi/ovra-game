@@ -359,7 +359,7 @@ export function createMap(): GameMap {
     }
   }
 
-  // Structures (team 0, then mirrored for team 1). Dota-style layout:
+  // Structures (team 0, then mirrored for team 1). Lane layout:
   //   lane: tier-1 tower out in the lane → tier-2 tower + barracks as a gate where the
   //   lane leaves the base → two shrine towers guarding the Shrine.
   const structures: StructureSpawn[] = [];

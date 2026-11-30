@@ -1,6 +1,8 @@
 # Ovra — Game Design & Technical Plan
 
-> A mobile 3v3 lane-strategy game in the spirit of Dota 2, with original heroes, names and art.
+> A mobile 3v3 lane-strategy game with original heroes, names and art.
+>
+> These are working notes written during development, and some sections describe older versions. For the current game, start at the [README](../README.md).
 
 ## 1. Decisions so far
 
@@ -11,7 +13,7 @@
 | Visuals | **2D top-down now, 3D later.** Game logic is fully separate from rendering so the 2D renderer can be replaced without touching gameplay. |
 | Mode | 3v3. Empty slots are filled with bots. Phase 1 is offline (you + 5 bots). |
 | Heroes | 3 to start (proposals below, expected to change). Each has 3 abilities; one is always the Ultimate. Abilities can be active or passive. |
-| Structure order | Like Dota 2 (see §3). |
+| Structure order | Lane by lane toward the Shrine (see §3). |
 | Creeps | Yes. Lane creep waves are core. Neutral jungle camps are planned for the jungle rooms. |
 
 ## 2. Technology
@@ -43,7 +45,7 @@ If 3D performance in a Capacitor WebView ever becomes a blocker, the simulation 
   - **Trees** only block you if their tops (their ground level + 1) are at or above your level. So a ward or hero on a hill sees over the normal forest into the paths, but not over the trees around a base.
   - **Uphill attacks:** ranged attacks (heroes, creeps, towers) from lower ground onto higher ground miss 25% of the time (melee attacks never miss), and you need vision up there to keep attacking at all.
   - **Drawing:** plateaus and hills are drawn lighter with dark cliff edges.
-- **Per team (Dota-style layout):**
+- **Per team (classic lane layout):**
   - each lane: Tier‑1 and Tier‑2 towers, then a Tier‑3 tower with two barracks at the base gate. On each team's **hard lane** the Tier‑1 stands up near the lane's corner (well clear of the river's end) with a forest trail just behind it, so a teammate can come in to help.
   - **Only the mid lane crosses water.** The side lanes are solid ground all the way round their corners: the river ends where it reaches a side lane, with a slope down into it, so heroes on the lane are on high ground and see anyone coming up the river.
   - base: 2 Shrine towers in front of the Shrine
@@ -261,7 +263,7 @@ Re-run the script after any hero or item change and keep every hero within about
 
 - **First Blood:** the first hero kill of the match pays +100 gold.
 - **Multi-kills:** kills within 10 s of each other. **Double Kill**, then **Triple Kill — Team Wipe** (all three enemies in a 3v3).
-- **Streaks** (kills without dying): **Hot Streak** (3), **Blazing** (4), **Inferno** (5), **Legendary** (6+). The phrases are original or plain English, not Dota's callouts.
+- **Streaks** (kills without dying): **Hot Streak** (3), **Blazing** (4), **Inferno** (5), **Legendary** (6+). The phrases are original or plain English, not another game's callouts.
 - **Shutdown:** killing a hero on a streak pays 60 gold per kill above 2, up to 400.
 - **Announcer:** a big banner in the middle of the screen, and a voice (lines and rules in `docs/ANNOUNCER-LINES.md`).
 - **End of match:** a table of every player's level, K/D/A, last hits/denies, gold earned, damage to heroes, damage to buildings, healing and items, with a ★ MVP. It also appears after a surrender, saying who surrendered.
@@ -465,4 +467,4 @@ These were proposed and are parked for later:
 - **Mobile UX:** landscape lock, safe areas (notch), large touch targets (≥ 44 pt), pausing on app background (offline only), haptics.
 - **Stores:** privacy policy, age rating questionnaires, data-collection disclosures, app icons/screenshots, in-app purchase rules if cosmetics are sold (Apple/Google take a cut and require their billing).
 - **Online phase:** cheat prevention through an authoritative server, latency compensation, servers in your players' regions, reconnects, AFK/leaver handling (a bot takes over).
-- **Legal/IP:** keep heroes, names, icons and map art original. The genre is fine; copying Dota assets or names is not.
+- **Legal/IP:** keep heroes, names, icons and map art original. The genre is fine; copying another game's assets or names is not.
