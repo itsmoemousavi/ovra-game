@@ -33,6 +33,10 @@ The version you're playing is shown in **Settings → View** in the game.
 
 ## 0.19.x · The late game
 
+### 0.19.5
+
+- Behind the scenes: the maker's name in the README and credits is now Moe Mousavi.
+
 ### 0.19.4
 
 - **Shop:** the yellow **+** skill buttons no longer show on top of the open shop.
