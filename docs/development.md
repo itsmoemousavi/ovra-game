@@ -54,4 +54,4 @@ Random bot lineups show how often each hero wins. The target is 45 to 55% for ev
 
 ## Releases
 
-Every change gets a version number and an entry in the [patch notes](../CHANGELOG.md). A GitHub Actions [workflow](../.github/workflows/deploy-pages.yml) tests and builds each push, and publishes the playable site to GitHub Pages from the development branch.
+Every change gets a version number and an entry in the [patch notes](../CHANGELOG.md). A GitHub Actions [workflow](../.github/workflows/deploy-pages.yml) tests and builds each push, and publishes the playable site to GitHub Pages from the `dev` branch.
